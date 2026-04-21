@@ -1,0 +1,21 @@
+# ArgoCD Configuration Example
+# Copy this to .env and update with your values
+
+# ArgoCD Server URL
+ARGOCD_SERVER=https://your-argocd-server.com
+
+# Authentication Methods (use one of the following):
+
+# Method 1: API Key (Recommended for automation)
+# Generate API key from ArgoCD UI: Settings > Accounts > Generate New Token
+# ARGOCD_API_KEY=your-api-key-here
+
+# Method 2: JWT Token (if you have one)
+# ARGOCD_TOKEN=your-jwt-token
+
+# Method 3: Username/Password (less secure)
+# ARGOCD_USERNAME=your-username
+# ARGOCD_PASSWORD=your-password
+
+# Optional: Custom output directory (default: ArgoCD)
+# OUTPUT_DIR=ArgoCD
